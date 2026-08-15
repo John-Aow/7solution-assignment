@@ -2,6 +2,12 @@
 
 RESTful API สำหรับจัดการผู้ใช้ พัฒนาด้วย Go, MongoDB และ JWT (HS256)
 
+## Design decision
+
+- [Design Decision Document](https://docs.google.com/document/d/1KxymKqPvsapD-3JlvNNqyzYlLWtuR7EPnYBRNBiqrS8/edit?usp=sharing)
+
+
+
 ## Requirements
 
 เลือกติดตั้งได้ 1 แบบ:
@@ -217,6 +223,8 @@ curl -X POST http://localhost:8080/api/v1/auth/refresh \
 - password ถูก bcrypt hash ก่อนบันทึก และไม่ถูกส่งออกใน response/log
 - ทุก endpoint ใต้ `/api/v1/users` ต้องส่ง JWT ที่ถูกต้อง
 - role `user` แก้ไขได้เฉพาะข้อมูลของตัวเอง และ role `admin` แก้ไขข้อมูลของผู้ใช้คนใดก็ได้
+
+
 
 ## Test and quality checks
 
