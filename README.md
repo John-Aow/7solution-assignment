@@ -266,6 +266,3 @@ curl -X DELETE http://localhost:8080/api/v1/users/<user-id> \
 | `PATCH` | `/api/v1/users/{id}` | Yes; user แก้ได้เฉพาะตัวเอง, admin แก้ได้ทุกคน |
 | `DELETE` | `/api/v1/users/{id}` | Yes |
 
-## Operational behavior
-
-The service logs HTTP method, path, status and elapsed time for each request. A background goroutine counts all users every 10 seconds. `SIGINT` and `SIGTERM` initiate graceful HTTP shutdown; its background worker shares the application context and exits with it.
